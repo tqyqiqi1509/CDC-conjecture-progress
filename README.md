@@ -1,24 +1,24 @@
-# CDC猜想的进展（12月之后）
+# Progress on the CDC Conjecture (December Onward)
 
-本页面按研究材料的时间顺序更新，保留原始档案名称与完整 ZIP。
+The research archives are listed in chronological order, with their original filenames and complete ZIP files preserved.
 
-含有 Astra 6.3 标记的档案为 6.3-astra 之后跑出的结果。此前的档案为 6.2-astra-ultra 或 6-Pro 的结果。
+Archives marked “Astra 6.3” contain results from runs conducted after the transition to 6.3-astra. Earlier archives contain results from 6.2-astra-ultra or 6-Pro.
 
-部分 ZIP 包含联合研究材料和原始对话记录，见下表。
+Some ZIP files contain joint research materials and original conversation records, as indicated below.
 
-持续更新。
+This collection will be updated continuously.
 
-| 日期 | 原始档案 | 备注 |
+| Date | Original archive | Notes |
 | --- | --- | --- |
-| 2026-12-01 | [CDC_1.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_1.zip) | 含 GSC 关联审查文件 |
-| 2026-12-05 | [CDC_2.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_2.zip) | 含 GSC 关联归档、交叉研究和 HH_GSC_CDC 来源资料 |
-| 2026-12-08 | [CDC_3.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_3.zip) | CDC、GSC、ARS5 三线归档，含三项目书目 ZIP |
-| 2026-12-12 | [CDC_4.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_4.zip) | CDC、GSC、ARS5 联合阶段包 |
-| 2026-12-13 | [CDC_5.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_5.zip) |  |
-| 2026-12-13 | [CDC_6.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_6.zip) |  |
-| 2026-12-13 | [CDC_Astra6.3  new_round0.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round0.zip) |  |
-| 2026-12-15 | [CDC_Astra6.3  new_round1.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round1.zip) | 含 CDC、GSC、ARS5 及 HH 联合历史归档 |
-| 2026-12-15 | [CDC_Astra6.3  new_round2.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round2.zip) | 含原始对话恢复及对话记录 |
-| 2026-12-16 | [CDC_Astra6.3  new_round3.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round3.zip) |  |
-| 2026-12-16 | [CDC_Astra6.3  new_round4.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round4.zip) | 含 CDC、ARS5 联合 shared-stage |
-| 2026-12-17 | [CDC_Astra6.3  new_round5.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round5.zip) | 含 CDC、ARS5 联合技术材料 |
+| 2026-12-01 | [CDC_1.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_1.zip) | Includes GSC-related review files |
+| 2026-12-05 | [CDC_2.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_2.zip) | Includes GSC-related archives, cross-project research, and HH_GSC_CDC source materials |
+| 2026-12-08 | [CDC_3.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_3.zip) | CDC, GSC, and ARS5 archives, including bibliographic ZIP files for all three projects |
+| 2026-12-12 | [CDC_4.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_4.zip) | Joint CDC, GSC, and ARS5 research archive |
+| 2026-12-13 | [CDC_5.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_5.zip) | |
+| 2026-12-13 | [CDC_6.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_6.zip) | |
+| 2026-12-13 | [CDC_Astra6.3  new_round0.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round0.zip) | |
+| 2026-12-15 | [CDC_Astra6.3  new_round1.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round1.zip) | Includes joint historical archives for CDC, GSC, ARS5, and HH |
+| 2026-12-15 | [CDC_Astra6.3  new_round2.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round2.zip) | Includes recovered original conversations and conversation records |
+| 2026-12-16 | [CDC_Astra6.3  new_round3.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round3.zip) | |
+| 2026-12-16 | [CDC_Astra6.3  new_round4.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round4.zip) | Includes a shared-stage archive for CDC and ARS5 |
+| 2026-12-17 | [CDC_Astra6.3  new_round5.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round5.zip) | Includes joint CDC and ARS5 technical materials |
