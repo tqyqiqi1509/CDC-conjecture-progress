@@ -1,6 +1,6 @@
 # Progress on the CDC Conjecture (December Onward)
 
-The research archives are listed in chronological order, with their original filenames and complete ZIP files preserved.
+The research roadmap is listed first, followed by the research archives in chronological order, with their original filenames and complete ZIP files preserved.
 
 Archives marked “Astra 6.3” contain results from runs conducted after the transition to 6.3-astra. Earlier archives contain results from 6.2-astra-ultra or 6-Pro.
 
@@ -10,6 +10,7 @@ This collection will be updated continuously.
 
 | Date | Original archive | Notes |
 | --- | --- | --- |
+| Ongoing (including pre-December work) | [CDC_Roadmap_Detailed_Stage.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Roadmap_Detailed_Stage.zip) | Detailed research roadmap. Updated regularly. |
 | 2026-12-01 | [CDC_1.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_1.zip) | Includes GSC-related review files |
 | 2026-12-05 | [CDC_2.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_2.zip) | Includes GSC-related archives, cross-project research, and HH_GSC_CDC source materials |
 | 2026-12-08 | [CDC_3.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_3.zip) | CDC, GSC, and ARS5 archives, including bibliographic ZIP files for all three projects |
