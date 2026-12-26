@@ -23,3 +23,4 @@ This collection will be updated continuously.
 | 2026-12-16 | [CDC_Astra6.3  new_round3.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round3.zip) | |
 | 2026-12-16 | [CDC_Astra6.3  new_round4.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round4.zip) | Includes a shared-stage archive for CDC and ARS5 |
 | 2026-12-17 | [CDC_Astra6.3  new_round5.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round5.zip) | Includes joint CDC and ARS5 technical materials |
+| 2026-12-26 | [CDC_Astra6.3  new_round6.zip](https://github.com/tqyqiqi1509/CDC-conjecture-progress/releases/download/december-progress/CDC_Astra6.3.new_round6.zip) | |
